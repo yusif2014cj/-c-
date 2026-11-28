@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Уроки с душой — учитель начальных классов</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ef;--bg2:#f3e8dc;--card:#fffdf9;--ink:#2a2622;--mute:#6d645b;--green:#2f4a3c;--rose:#e9c9c0;--rose2:#c98f86;--line:#e8dccd;--shadow:0 14px 40px rgba(80,55,40,.10);--hd:'Onest',system-ui,sans-serif;--tx:'Lora',Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font:18px/1.7 var(--tx);overflow-x:hidden}
+h1,h2,h3,.btn,nav a,.logo{font-family:var(--hd)}
+h1{font-size:clamp(2.3rem,5.6vw,4.2rem);line-height:1.08;letter-spacing:-.03em;font-weight:700}
+h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1.12;letter-spacing:-.025em;font-weight:700;margin-bottom:14px}
+h3{font-size:1.2rem;font-weight:600;margin-bottom:6px}
+p{color:var(--mute)}
+section{padding:96px 24px}
+.wrap{max-width:1120px;margin:0 auto}
+.lead{max-width:560px;margin-bottom:48px}
+a{color:inherit;text-decoration:none}
+header{position:fixed;top:0;left:0;right:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{max-width:1120px;margin:0 auto;height:68px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:700;font-size:1.25rem;color:var(--green);display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:50% 50% 50% 8px;background:var(--rose2);display:block}
+nav{display:flex;gap:28px;font-size:.95rem;font-weight:500}
+nav a{color:var(--mute)}nav a:hover{color:var(--green)}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;font-size:1rem;border:1.5px solid var(--green);transition:.25s;cursor:pointer}
+.btn.fill{background:var(--green);color:var(--bg)}
+.btn.fill:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,74,60,.28)}
+.btn.line:hover{background:var(--green);color:var(--bg)}
+.btn.sm{padding:10px 20px;font-size:.92rem}
+.hero{padding-top:150px;background:radial-gradient(900px 500px at 85% 20%,var(--rose),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero p.sub{font-size:1.2rem;margin:22px 0 34px;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.photo{position:relative;aspect-ratio:4/5;border-radius:200px 200px 28px 28px;overflow:hidden;background:linear-gradient(160deg,var(--rose),var(--bg2));box-shadow:var(--shadow);border:8px solid var(--card);display:grid;place-items:center;text-align:center;color:var(--mute);font:500 .95rem var(--hd)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.heroart{position:relative}
+.leaf{position:absolute;left:-34px;bottom:30px;width:110px;height:110px;border-radius:0 100% 0 100%;background:var(--green);opacity:.9;z-index:2;transform:rotate(-12deg)}
+.dot{position:absolute;right:-18px;top:34px;width:70px;height:70px;border-radius:50%;border:3px solid var(--rose2);z-index:2}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about .text p+p{margin-top:16px}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow);transition:.3s}
+.card:hover{transform:translateY(-5px)}
+.ic{width:48px;height:48px;border-radius:16px;background:var(--rose);color:var(--green);display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.subj{background:var(--bg2)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid3 .card{display:flex;flex-direction:column}
+.grid3 .card p{flex:1;margin-bottom:22px}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.dip{position:relative;aspect-ratio:3/4;background:var(--card);border-radius:10px;border:1px solid var(--line);box-shadow:var(--shadow);display:grid;place-items:center;text-align:center;padding:30px}
+.dip:nth-child(1){transform:rotate(-1.6deg)}.dip:nth-child(3){transform:rotate(1.6deg)}
+.dip::before{content:"";position:absolute;inset:14px;border:2px solid var(--rose2);border-radius:4px;opacity:.55;pointer-events:none}
+.dip b{font:600 1rem var(--hd);color:var(--green);display:block;margin-top:10px}
+.dip small{color:var(--mute);font-size:.88rem}
+.cap{text-align:center;margin-top:36px;font-style:italic;color:var(--mute)}
+.steps{background:var(--bg2)}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;position:relative;counter-reset:s}
+.tl::before{content:"";position:absolute;top:22px;left:5%;right:5%;border-top:2px dashed var(--rose2)}
+.st{position:relative;counter-increment:s}
+.st::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--bg);display:grid;place-items:center;font:600 1.05rem var(--hd);position:relative;z-index:1;margin-bottom:16px}
+.book .box{background:var(--green);color:#fbf6ef;border-radius:40px;padding:72px 40px;text-align:center;position:relative;overflow:hidden}
+.book .box::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:var(--rose2);opacity:.28}
+.book h2{color:#fbf6ef;position:relative;z-index:1}
+.book p{color:#d9e4dc;position:relative;z-index:1}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:760px;margin:40px auto;position:relative;z-index:1}
+.num{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:26px 16px}
+.num small{display:block;font:500 .92rem var(--hd);color:#d9e4dc;margin-bottom:6px}
+.num b{font:700 clamp(1.3rem,3.2vw,1.9rem) var(--hd);white-space:nowrap}
+.book .cta{justify-content:center;position:relative;z-index:1}
+.book .btn.fill{background:#fbf6ef;color:var(--green);border-color:#fbf6ef}
+.book .btn.line{color:#fbf6ef;border-color:#fbf6ef}
+.book .btn.line:hover{background:#fbf6ef;color:var(--green)}
+footer{padding:48px 24px;text-align:center;border-top:1px solid var(--line)}
+footer .logo{justify-content:center;margin-bottom:10px}
+footer a{color:var(--green);font-family:var(--hd);font-weight:500}
+.rev{opacity:0;transform:translateY(24px);transition:.8s}
+.rev.on{opacity:1;transform:none}
+@media (max-width:900px){
+nav{display:none}
+section{padding:68px 20px}
+.hero{padding-top:110px}
+.hero .wrap,.about .wrap{grid-template-columns:1fr;gap:40px}
+.heroart{max-width:380px;margin:0 auto;width:100%}
+.grid3,.dgrid{grid-template-columns:1fr}
+.dip{max-width:340px;margin:0 auto;width:100%}
+.tl{grid-template-columns:1fr;gap:26px}
+.tl::before{top:0;bottom:0;left:22px;right:auto;border-top:0;border-left:2px dashed var(--rose2)}
+.st{padding-left:64px}.st::before{position:absolute;left:0;top:0}
+.nums{grid-template-columns:1fr}
+.book .box{padding:52px 22px;border-radius:32px}
+.vals{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="bar">
+<a class="logo" href="#top"><i></i>Уроки с душой</a>
+<nav>
+<a href="#about">О себе</a>
+<a href="#subjects">Предметы</a>
+<a href="#edu">Образование</a>
+<a href="#contacts">Контакты</a>
+</nav>
+<a class="btn fill sm" href="#contacts">Записаться</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div>
+<h1>Учиться — это не страшно. Это интересно.</h1>
+<p class="sub">Я помогаю детям начальных классов поверить в себя, полюбить знания и спокойно прийти к хорошим оценкам — шаг за шагом, в удобном для ребёнка темпе.</p>
+<div class="cta">
+<a class="btn fill" href="tel:+79897922124">Записаться на занятие</a>
+<a class="btn line" href="tel:+79897922124">Узнать подробности</a>
+</div>
+</div>
+<div class="heroart">
+<i class="leaf"></i><i class="dot"></i>
+<div class="photo">
+<span>Сюда поставь фото мамы<br>(файл photo.jpg)</span>
+</div>
+</div>
+</div></section>
+
+<section id="about" class="about">
+<div class="wrap">
+<div class="text rev">
+<h2>Здравствуйте, я — учитель начальных классов</h2>
+<p>Много лет я работаю с детьми младшего школьного возраста и знаю: за каждой «тройкой» стоит не лень, а потерянная уверенность. Мне важно найти к каждому ученику свой ключик — объяснить так, чтобы стало понятно и даже захотелось разобраться глубже.</p>
+<p>На моих занятиях можно спрашивать, ошибаться и пробовать снова. Я терпеливо объясняю столько раз, сколько нужно, и радуюсь каждой маленькой победе вместе с ребёнком и родителями.</p>
+</div>
+<div class="vals rev">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg></div><h3>Любовь к детям</h3><p>Тёплая атмосфера, где не страшно ошибаться.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg></div><h3>Индивидуальный подход</h3><p>Программа строится под ребёнка, а не наоборот.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div><h3>Терпение</h3><p>Объясняю спокойно и столько раз, сколько нужно.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>Результат</h3><p>Понятный прогресс, который видно в тетради и в дневнике.</p></div>
+</div>
+</div>
+</section>
+
+<section id="subjects" class="subj">
+<div class="wrap">
+<h2 class="rev">Чему я учу</h2>
+<p class="lead rev">Занятия для детей 1–4 классов.</p>
+<div class="grid3">
+<div class="card rev"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h6a3 3 0 0 1 2 1 3 3 0 0 1 2-1h6v14h-6a3 3 0 0 0-2 1 3 3 0 0 0-2-1H4z"/><path d="M12 6v14"/></svg></div><h3>Русский язык</h3><p>Грамотность без зубрёжки.</p><a class="btn line sm" href="#contacts">Хочу заниматься</a></div>
+<div class="card rev"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 20c0-8 5-14 15-16-1 10-7 15-15 16z"/><path d="M5 20c2-5 5-8 9-10"/></svg></div><h3>Чтение</h3><p>Учимся читать с интересом.</p><a class="btn line sm" href="#contacts">Хочу заниматься</a></div>
+<div class="card rev"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Математика</h3><p>Счёт, задачи и логика.</p><a class="btn line sm" href="#contacts">Хочу заниматься</a></div>
+<div class="card rev"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16z"/></svg></div><h3>Помощь с уроками</h3><p>Поддержка с домашними заданиями.</p><a class="btn line sm" href="#contacts">Хочу заниматься</a></div>
+<div class="card rev"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div><h3>Подготовка к школе</h3><p>Мягкий старт для первоклассников.</p><a class="btn line sm" href="#contacts">Хочу заниматься</a></div>
+<div class="card rev"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7h8M8 12h8M8 17h5"/></svg></div><h3>Развитие речи</h3><p>Учимся красиво говорить.</p><a class="btn line sm" href="#contacts">Хочу заниматься</a></div>
+</div>
+</div>
+</section>
+
+<section id="edu">
+<div class="wrap">
+<h2 class="rev" style="text-align:center">Образование и квалификация</h2>
+<p class="lead rev" style="text-align:center;margin-inline:auto">Три диплома</p>
+<div class="dgrid">
+<div class="dip"><div><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--rose2)" stroke-width="1.5"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg><b>Диплом 1</b><small>Место для скана</small></div></div>
+<div class="dip"><div><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--rose2)" stroke-width="1.5"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg><b>Диплом 2</b><small>Место для скана</small></div></div><div class="dip"><div><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--rose2)" stroke-width="1.5"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg><b>Диплом 3</b><small>Место для скана</small></div></div>
+</div>
+<p class="cap rev">Высшее педагогическое образование + дополнительная квалификация</p>
+</div>
+</section>
+
+<section class="steps">
+<div class="wrap">
+<h2 class="rev">Как проходят занятия</h2>
+<div class="tl">
+<div class="st rev"><h3>Знакомство</h3><p>Беседа с ребёнком и родителями.</p></div>
+<div class="st rev"><h3>План</h3><p>Программа под ребёнка.</p></div>
+<div class="st rev"><h3>Занятия</h3><p>Онлайн или офлайн.</p></div>
+<div class="st rev"><h3>Обратная связь</h3><p>Родители всегда в курсе.</p></div>
+<div class="st rev"><h3>Результат</h3><p>Уверенность и хорошие оценки.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contacts" class="book">
+<div class="wrap">
+<div class="box rev">
+<h2>Хотите, чтобы ребёнок полюбил учиться?</h2>
+<p>Позвоните или напишите.</p>
+<div class="nums">
+<a class="num" href="tel:+79897922124"><small>Записаться</small><b>+7 (989) 792-21-24</b></a>
+<a class="num" href="tel:+79897922124"><small>Узнать подробности</small><b>+7 (989) 792-21-24</b></a>
+</div>
+<div class="cta">
+<a class="btn fill" href="tel:+79897922124">Позвонить</a>
+<a class="btn line" href="https://max.ru/u/f9LHodD0cOJ7M3_ImtWEun4R74PQKmXjz69RSwF0nu7OjU3u9EcOprq_OZQ" target="_blank" rel="noopener">Написать в MAX</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<a class="logo" href="#top"><i></i>Уроки с душой</a>
+<p><a href="tel:+79897922124">+7 (989) 792-21-24</a></p>
+<p style="margin-top:8px;font-style:italic">С любовью к детям и профессии</p>
+<p style="margin-top:8px">© 2026</p>
+</footer>
+
+<script>
+(function(){
+var els=document.querySelectorAll('.rev');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
